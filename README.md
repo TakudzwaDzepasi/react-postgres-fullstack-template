@@ -152,10 +152,3 @@ When developing locally with Hyperdrive, you **must** use the Docker setup provi
 
 This approach is the recommended and supported method for local development with this application. Attempting to use a remote database for local development with Hyperdrive is not currently supported, but is being worked on.
 
-## Resources
-
-- [Neon PostgreSQL with Cloudflare Workers and Hyperdrive](https://developers.cloudflare.com/hyperdrive/examples/neon/)
-- [Cloudflare Vite Plugin](https://www.npmjs.com/package/@cloudflare/vite-plugin)
-- [Cloudflare Hyperdrive Documentation](https://developers.cloudflare.com/hyperdrive/get-started/)
-- [Hono - Fast, Lightweight, Web Framework for Cloudflare Workers](https://hono.dev/docs/getting-started/cloudflare-workers)
-- [Workers Smart Placement](https://developers.cloudflare.com/workers/configuration/smart-placement/)
